@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agri-Sentinel AI Dashboard</title>
+    <link rel="stylesheet" href="style.css?v=2.0">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Agri-Sentinel AI <span class="subtitle">Bio-Hybrid Early Warning System</span></h1>
+            <div class="header-controls">
+                <!-- Live Hardware Monitor - No Sim Buttons -->
+                <button id="resetBtn" class="btn-reset">RESET DEMO</button>
+                <!-- Live Hardware Monitor -->
+                <div class="status-indicator" id="systemStatus">WAITING FOR HARDWARE...</div>
+            </div>
+        </header>
+
+        <main>
+            <!-- Field Mode Overlay (Pop-up when anomaly detected) -->
+            <section id="fieldMode" class="field-overlay hidden">
+                <div class="field-content">
+                    <div class="alert-banner">
+                        <h2 class="blink">⚠️ RED SENTINEL ALERT</h2>
+                        <p>ISOLATION FOREST ANOMALY DETECTED (SCORE < 0)</p>
+                                <p style="font-size: 0.9em; margin-top: 5px">Visual Confirmation Required Immediately
+                                </p>
+                    </div>
+
+                    <div class="camera-interface">
+                        <video id="cameraFeed" autoplay playsinline></video>
+                        <canvas id="cameraCanvas" style="display:none;"></canvas>
+
+                        <div class="cam-controls">
+                            <button id="captureBtn" class="btn-capture">🔍 ANALYZE PLANT</button>
+
+                            <!-- Manual Upload Option -->
+                            <div style="margin-top: 10px; text-align: center;">
+                                <label for="fileInput" class="btn-upload"
+                                    style="cursor: pointer; display: inline-block; padding: 8px 16px; background: rgba(255, 255, 255, 0.1); border: 1px solid var(--neon-cyan); color: var(--neon-cyan); border-radius: 4px; font-size: 0.9em;">
+                                    📂 UPLOAD IMAGE
+                                </label>
+                                <input type="file" id="fileInput" accept="image/*" style="display: none;">
+                            </div>
+                        </div>
+
+                        <div id="diagnosisResult" class="result-box hidden">
+                            <h3>DIAGNOSIS REPORT</h3>
+                            <div class="result-details">
+                                <span class="label">Condition:</span>
+                                <span id="diseaseLabel" class="value">Analyzing...</span>
+                            </div>
+                            <div class="result-details">
+                                <span class="label">Confidence:</span>
+                                <span id="confidenceVal" class="value">--</span>
+                            </div>
+                            <div class="action-plan" id="actionPlan"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Top Row: Real-time Analytics -->
+            <section class="card health-panel">
+                <div class="chart-header">
+                    <h2>Real-Time Bio-Analytics</h2>
+                    <span id="hardware-ip" style="font-size: 0.8em; color: #64748b;">Listening on 0.0.0.0:8000</span>
+                </div>
+
+                <div class="analytics-layout">
+                    <!-- Left: Current PPM -->
+                    <div class="metric-box">
+                        <h3>Current VOC Level</h3>
+                        <div class="big-number" id="currentPPM">--</div>
+                        <span class="unit">PPM</span>
+                        <div class="sub-metric">Temp: <span id="currentTemp">--</span>°C</div>
+                    </div>
+
+                    <!-- Right: Anomaly Score Chart -->
+                    <div class="chart-container" style="flex-grow: 1; height: 250px;">
+                        <canvas id="anomalyChart"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bottom Row: Economics & Map -->
+            <div class="dashboard-grid">
+                <section class="card map-panel">
+                    <h2>Sentinel Map</h2>
+                    <div class="farm-grid" id="farmGrid"></div>
+                </section>
+
+                <!-- ROI Section Removed -->
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js?v=4.0"></script>
+</body>
+
+</html>

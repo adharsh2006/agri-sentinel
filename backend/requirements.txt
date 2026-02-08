@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+numpy
+scikit-learn
+tensorflow
+opencv-python-headless
+joblib
+python-multipart
+# For real usage, user might need 'requests' or similar in other scripts
+requests

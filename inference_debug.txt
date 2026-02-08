@@ -1,0 +1,4 @@
+
+[1770529364] Image Saved: debug_received_1770529364.jpg Size: (900, 1200, 3)
+[1770529364] Green Ratio: 0.5602
+[1770529364] Prediction: CMD (1.00) Raw: [[  0   0   0 255   0   0]]

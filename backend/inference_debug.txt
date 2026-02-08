@@ -1,0 +1,88 @@
+
+[1770399459] Image Saved: debug_received_1770399459.jpg Size: (1200, 1600, 3)
+[1770399459] Green Ratio: 0.0025
+[1770399459] FILTERED: Not a plant.
+
+[1770399472] Image Saved: debug_received_1770399472.jpg Size: (900, 1200, 3)
+[1770399472] Green Ratio: 0.5602
+[1770399472] Prediction: Unknown (255.00) Raw: [[  0   0   0   0   0 255]]
+
+[1770400795] Image Saved: debug_received_1770400795.jpg Size: (900, 1200, 3)
+[1770400795] Green Ratio: 0.5602
+[1770400795] Prediction: Unknown (255.00) Raw: [[  0   0   0   0   0 255]]
+
+[1770401505] Image Saved: debug_received_1770401505.jpg Size: (900, 1200, 3)
+[1770401505] Green Ratio: 0.5602
+[1770401505] Prediction: CMD (255.00) Raw: [[  0   0   0 255   0   0]]
+
+[1770404384] Image Saved: debug_received_1770404384.jpg Size: (1200, 1600, 3)
+[1770404384] Green Ratio: 0.0003
+[1770404384] FILTERED: Not a plant.
+
+[1770404396] Image Saved: debug_received_1770404396.jpg Size: (900, 1200, 3)
+[1770404396] Green Ratio: 0.5602
+[1770404396] Prediction: CMD (255.00) Raw: [[  0   0   0 255   0   0]]
+
+[1770452754] Image Saved: debug_received_1770452754.jpg Size: (480, 640, 3)
+[1770452754] Green Ratio: 0.0000
+[1770452754] FILTERED: Not a plant.
+
+[1770489743] Image Saved: debug_received_1770489743.jpg Size: (900, 1200, 3)
+[1770489743] Green Ratio: 0.5602
+[1770489743] Prediction: CMD (255.00) Raw: [[  0   0   0 255   0   0]]
+
+[1770490026] Image Saved: debug_received_1770490026.jpg Size: (1, 1, 3)
+[1770490026] Green Ratio: 0.0000
+[1770490026] FILTERED: Not a plant.
+
+[1770490085] Image Saved: debug_received_1770490085.jpg Size: (1, 1, 3)
+[1770490085] Green Ratio: 0.0000
+[1770490085] FILTERED: Not a plant.
+
+[1770490135] Image Saved: debug_received_1770490135.jpg Size: (1, 1, 3)
+[1770490135] Green Ratio: 0.0000
+[1770490135] FILTERED: Not a plant.
+
+[1770490484] Image Saved: debug_received_1770490484.jpg Size: (900, 1200, 3)
+[1770490484] Green Ratio: 0.5602
+[1770490484] Prediction: CMD (255.00) Raw: [[  0   0   0 255   0   0]]
+
+[1770490601] Image Saved: debug_received_1770490601.jpg Size: (900, 1200, 3)
+[1770490601] Green Ratio: 0.5602
+[1770490601] Prediction: CMD (255.00) Raw: [[  0   0   0 255   0   0]]
+
+[1770491886] Image Saved: debug_received_1770491886.jpg Size: (900, 1200, 3)
+[1770491886] Green Ratio: 0.5602
+[1770491886] Prediction: CMD (255.00) Raw: [[  0   0   0 255   0   0]]
+
+[1770492454] Image Saved: debug_received_1770492454.jpg Size: (900, 1200, 3)
+[1770492454] Green Ratio: 0.5602
+[1770492454] Prediction: CMD (255.00) Raw: [[  0   0   0 255   0   0]]
+
+[1770492950] Image Saved: debug_received_1770492950.jpg Size: (900, 1200, 3)
+[1770492950] Green Ratio: 0.5602
+[1770492950] Prediction: CMD (255.00) Raw: [[  0   0   0 255   0   0]]
+
+[1770493335] Image Saved: debug_received_1770493335.jpg Size: (900, 1200, 3)
+[1770493335] Green Ratio: 0.5602
+[1770493335] Prediction: CMD (255.00) Raw: [[  0   0   0 255   0   0]]
+
+[1770493847] Image Saved: debug_received_1770493847.jpg Size: (900, 1200, 3)
+[1770493847] Green Ratio: 0.5602
+[1770493847] Prediction: CMD (1.00) Raw: [[  0   0   0 255   0   0]]
+
+[1770494264] Image Saved: debug_received_1770494264.jpg Size: (900, 1200, 3)
+[1770494264] Green Ratio: 0.5602
+[1770494264] Prediction: CMD (1.00) Raw: [[  0   0   0 255   0   0]]
+
+[1770494593] Image Saved: debug_received_1770494593.jpg Size: (900, 1200, 3)
+[1770494593] Green Ratio: 0.5602
+[1770494593] Prediction: CMD (1.00) Raw: [[  0   0   0 255   0   0]]
+
+[1770525693] Image Saved: debug_received_1770525693.jpg Size: (900, 1200, 3)
+[1770525693] Green Ratio: 0.5602
+[1770525693] Prediction: CMD (1.00) Raw: [[  0   0   0 255   0   0]]
+
+[1770526127] Image Saved: debug_received_1770526127.jpg Size: (900, 1200, 3)
+[1770526127] Green Ratio: 0.5602
+[1770526127] Prediction: CMD (1.00) Raw: [[  0   0   0 255   0   0]]
